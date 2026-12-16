@@ -15,6 +15,8 @@ Minecraft Beta 1.7.3 の大規模フォーク「Better than Adventure!」を、�
 [用語集](#用語集--glossary) &nbsp;?&nbsp;
 [参加方法](#翻訳に参加する--how-to-contribute) &nbsp;?&nbsp;
 
+---
+
 ### 日本語化の適用 / Applying this language pack
 
 BTA のランゲージパックは、リソースパックとは置き場所が異なります。**ZIP のまま `languages` フォルダに入れる**のがポイントです。
