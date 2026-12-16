@@ -15,7 +15,7 @@ Minecraft Beta 1.7.3 の大規模フォーク「Better than Adventure!」を、�
 [翻訳状況](#現在の翻訳状況--current-status) &nbsp;?&nbsp;
 [翻訳の手引き](#翻訳の手引き--translation-guide) &nbsp;?&nbsp;
 [用語集](#用語集--glossary) &nbsp;?&nbsp;
-[参加方法](#翻訳に参加する--how-to-contribute) &nbsp;?&nbsp
+[参加方法](#翻訳に参加する--how-to-contribute)
 
 </div>
 
