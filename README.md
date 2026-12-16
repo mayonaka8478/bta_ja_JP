@@ -552,3 +552,13 @@ base: mayonaka8478/bta_ja_JP : main   ←   head: あなたのアカウント/bt
 <a href="https://misskey.io/@abc_kuma1025" title="Misskey"><img src="https://cdn.simpleicons.org/misskey/A1CA03" width="26" height="26" alt="Misskey"></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://twitter.com/abc_kuma1025" title="X (Twitter)"><img src="https://cdn.simpleicons.org/x/000000" width="24" height="24" alt="X (Twitter)"></a>
+
+---
+
+<div align="center">
+
+<sub>Better than Adventure! は Minecraft Beta 1.7.3 の非公式フォークです。<br>Minecraft は Mojang Studios の商標であり、本プロジェクトは有志による翻訳であって、Mojang Studios が公式に承認したものではありません。</sub>
+
+<sub>Better than Adventure! is an unofficial fork of Minecraft Beta 1.7.3. <br>Minecraft is a trademark of Mojang Studios. This project is a fan-made translation and is not officially affiliated with or endorsed by Mojang Studios.</sub>
+
+</div>
