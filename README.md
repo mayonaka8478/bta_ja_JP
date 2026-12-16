@@ -73,7 +73,7 @@ Minecraft Beta 1.7.3 の大規模フォーク「Better than Adventure!」を、�
 
 <br>
 <br>
-
+a
 [本プロジェクト](#本プロジェクトについて) &nbsp;?&nbsp;
 [ファイル構成](#リポジトリの構成--repository-structure) &nbsp;?&nbsp;
 [翻訳状況](#現在の翻訳状況--current-status) &nbsp;?&nbsp;
