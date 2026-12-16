@@ -8,6 +8,70 @@
 Minecraft Beta 1.7.3 の大規模フォーク「Better than Adventure!」を、有志の手で日本語に翻訳するプロジェクトです。
 
 <br>
+
+<a href="https://www.youtube.com/watch?v=cOWYcxlanGY"><img src="https://img.youtube.com/vi/cOWYcxlanGY/maxresdefault.jpg" width="70%" alt="BTA! 8.0 リリーストレーラー"></a>
+
+<b>BTA! 8.0 リリーストレーラー</b><br>
+<sub>8.0 Release Trailer</sub>
+
+<br>
+<br>
+
+![Language](https://img.shields.io/badge/Language-日本語-e60012?style=for-the-badge&labelColor=2b2b2b)
+![Last Updated](https://img.shields.io/badge/最終更新-2026.08.30-8b949e?style=for-the-badge&labelColor=2b2b2b)
+
+<br>
+
+<!-- 公式リンク / Official links -->
+<sub>■ &nbsp; 公式 / Official &nbsp; ■</sub>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="120">
+<a href="https://www.betterthanadventure.net/"><img src="https://api.iconify.design/mdi/web.svg?color=%235aa938" width="40" height="40" alt="Website"></a><br>
+<b>公式サイト</b><br><sub>Website</sub>
+</td>
+<td align="center" valign="top" width="120">
+<a href="https://www.betterthanadventure.net/downloads/"><img src="https://api.iconify.design/mdi/download-circle.svg?color=%235aa938" width="40" height="40" alt="Download"></a><br>
+<b>ダウンロード</b><br><sub>Download</sub>
+</td>
+<td align="center" valign="top" width="120">
+<a href="https://www.betterthanadventure.net/installation-guide/"><img src="https://api.iconify.design/mdi/book-open-page-variant.svg?color=%235aa938" width="40" height="40" alt="Install Guide"></a><br>
+<b>導入ガイド</b><br><sub>Install Guide</sub>
+</td>
+<td align="center" valign="top" width="120">
+<a href="https://bta.miraheze.org"><img src="https://api.iconify.design/mdi/book-open-variant.svg?color=%235aa938" width="40" height="40" alt="Wiki"></a><br>
+<b>Wiki</b><br><sub>Wiki</sub>
+</td>
+<td align="center" valign="top" width="120">
+<a href="https://youtube.com/@BetterthanAdventure"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="38" height="38" alt="YouTube"></a><br>
+<b>YouTube</b><br><sub>Official</sub>
+</td>
+<td align="center" valign="top" width="120">
+<a href="https://www.betterthanadventure.net/discord"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord"></a><br>
+<b>Discord</b><br><sub>Official</sub>
+</td>
+</tr>
+</table>
+
+<br>
+
+<sub>■ &nbsp; 日本コミュニティ / Japanese Community &nbsp; ■</sub>
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="150">
+<a href="https://www.youtube.com/@betterthanadventurejp"><img src="https://cdn.simpleicons.org/youtube/FF0000" width="38" height="38" alt="YouTube JP"></a><br>
+<b>YouTube</b><br><sub>日本コミュニティ</sub>
+</td>
+<td align="center" valign="top" width="150">
+<a href="https://discord.gg/fVrhyRwXgw"><img src="https://cdn.simpleicons.org/discord/5865F2" width="40" height="40" alt="Discord JP"></a><br>
+<b>Discord</b><br><sub>日本コミュニティ</sub>
+</td>
+</tr>
+</table>
+
+<br>
 <br>
 
 [本プロジェクト](#本プロジェクトについて) &nbsp;?&nbsp;
