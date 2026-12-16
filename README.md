@@ -552,6 +552,11 @@ base: mayonaka8478/bta_ja_JP : main   ←   head: あなたのアカウント/bt
 <a href="https://misskey.io/@abc_kuma1025" title="Misskey"><img src="https://cdn.simpleicons.org/misskey/A1CA03" width="26" height="26" alt="Misskey"></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://twitter.com/abc_kuma1025" title="X (Twitter)"><img src="https://cdn.simpleicons.org/x/000000" width="24" height="24" alt="X (Twitter)"></a>
+</td>
+</tr>
+</table>
+
+</div>
 
 ---
 
