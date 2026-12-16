@@ -74,11 +74,11 @@ Minecraft Beta 1.7.3 の大規模フォーク「Better than Adventure!」を、�
 <br>
 <br>
 
-[日本語化の適用](#日本語化の適用) &nbsp;?&nbsp;
-[本プロジェクトについて](#本プロジェクトについて) &nbsp;?&nbsp;
-[ファイル構成](#リポジトリの構成--repository-structure) &nbsp;?&nbsp;
-[現在の翻訳状況](#現在の翻訳状況--current-status) &nbsp;?&nbsp;
-[翻訳の手引き](#翻訳の手引き--translation-guide) &nbsp;?&nbsp;
+[日本語化の適用](#日本語化の適用) &nbsp;・&nbsp;
+[本プロジェクトについて](#本プロジェクトについて) &nbsp;・&nbsp;
+[ファイル構成](#リポジトリの構成--repository-structure) &nbsp;・&nbsp;
+[現在の翻訳状況](#現在の翻訳状況--current-status) &nbsp;・&nbsp;
+[翻訳の手引き](#翻訳の手引き--translation-guide) &nbsp;・&nbsp;
 [用語集](#用語集--glossary) &nbsp;?&nbsp;
 [参加方法](#翻訳に参加する--how-to-contribute)
 
